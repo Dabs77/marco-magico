@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Marco mágico</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <video id="video" autoplay playsinline muted></video>
+  <canvas id="gl"></canvas>
+  <canvas id="overlay"></canvas>
+
+  <header id="top">
+    <div class="brand">✨ <b>Marco mágico</b></div>
+    <div id="hint"></div>
+    <button id="photoBtn" title="Foto con cuenta regresiva de 3 s (Espacio)">📸 Foto</button>
+  </header>
+
+  <aside id="help">
+    <b>Cómo se usa</b>
+    <ul>
+      <li>✋🤚 Haz una <b>L</b> con el pulgar y el índice de cada mano: entre ellas aparece la figura.</li>
+      <li>↔️ Separa, junta o gira las manos para cambiar su tamaño y forma.</li>
+      <li>🤏🤏 <b>Pellizca con las dos manos</b> a la vez: siguiente filtro.</li>
+      <li>✊✊ <b>Dos puños</b>: siguiente figura.</li>
+      <li>📸 <b>Foto</b>: cuenta 3 segundos para que alcances a poner las manos.</li>
+    </ul>
+    <small>Teclas: ← → filtro · ↑ ↓ figura · Espacio foto · H ocultar ayuda</small>
+  </aside>
+
+  <footer id="bar">
+    <div id="shapes" class="chips"></div>
+    <div id="filters" class="chips"></div>
+  </footer>
+
+  <div id="count"></div>
+  <div id="flash"></div>
+
+  <div id="start">
+    <div class="card">
+      <h1>✨ Marco mágico</h1>
+      <p>Forma una figura con tus dos manos y mira lo que hay dentro con un filtro: térmica, rayos X, cómic, neón, caleidoscopio…</p>
+      <p class="muted">Todo se procesa en tu navegador; el video no sale de tu equipo.</p>
+      <button id="startBtn">Activar cámara</button>
+      <p id="error"></p>
+    </div>
+  </div>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>
